@@ -1,4 +1,4 @@
-> $ sudo vi /etc/network/interfaces
+$ sudo vi /etc/network/interfaces
  iface eth0 inet static
  address 147.46.153.xxx
  netmask 255.255.255.0
@@ -6,15 +6,15 @@
  dns-search snu.ac.k>r
  dns-nameservers 147.46.80.1 147.46.37.10 
  
-> $ sudo /etc/init.d/networking restart 
+$ sudo /etc/init.d/networking restart 
 
-> $ sudo reboot
+$ sudo reboot
 
-> $ sudo sh -c "echo 'deb http://download.virtualbox.org/virtualbox/debian '$(lsb_release -cs)' contrib non-free' > /etc/apt/sources.list.d/virtualbox.list" && wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add - && sudo apt-get update && sudo apt-get install virtualbox-5.0
+$ sudo sh -c "echo 'deb http://download.virtualbox.org/virtualbox/debian '$(lsb_release -cs)' contrib non-free' /etc/apt/sources.list.d/virtualbox.list" && wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add - && sudo apt-get update && sudo apt-get install virtualbox-5.0
 
-> $ sudo rm -fr /var/lib/apt/lists
+$ sudo rm -fr /var/lib/apt/lists
 
-> $ sudo apt-get update -y
+$ sudo apt-get update -y
 Get:1 http://kr.archive.ubuntu.com precise Release.gpg [198 B]
 Get:2 http://kr.archive.ubuntu.com precise-updates Release.gpg [198 B]                                        
 Get:3 http://kr.archive.ubuntu.com precise-backports Release.gpg [198 B]                                      
@@ -118,7 +118,7 @@ Get:94 http://kr.archive.ubuntu.com precise-backports/universe Translation-en [3
 Fetched 29.3 MB in 7s (3,798 kB/s)                                                                                                                
 Reading package lists... Done
 
-> $ sudo apt-get upgrade -y
+$ sudo apt-get upgrade -y
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
