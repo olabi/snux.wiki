@@ -1,10 +1,10 @@
 $ sudo vi /etc/network/interfaces
- iface eth0 inet static
- address 147.46.153.xxx
- netmask 255.255.255.0
- gateway 147.46.153.1
- dns-search snu.ac.k>r
- dns-nameservers 147.46.80.1 147.46.37.10 
+` iface eth0 inet static`
+ `address 147.46.153.xxx`
+ `netmask 255.255.255.0`
+ `gateway 147.46.153.1`
+ `dns-search snu.ac.k>r`
+ `dns-nameservers 147.46.80.1 147.46.37.10 `
  
 $ sudo /etc/init.d/networking restart 
 
