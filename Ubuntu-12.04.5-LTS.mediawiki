@@ -6,7 +6,7 @@ $ sudo vi /etc/network/interfaces
 :: dns-search snu.ac.kr
 :: dns-nameservers 147.46.80.1 147.46.37.10
 </code>
- 
+
 $ sudo /etc/init.d/networking restart 
 
 $ sudo reboot
