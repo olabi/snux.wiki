@@ -2,10 +2,10 @@
 
 Automated installation
 You will run two scripts to accomplish the installation. Please read the contents of the scripts before running this to ensure you are aware of everything they will do: they are quite extensive. The scripts require that the running user can run commands as root via sudo.
-: <code> wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | sudo bash</code>
-: <code> wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash</code>
+ <pre> wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | sudo bash</pre>
+ <pre> wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash</pre>
 If you want to install an Open edX release, such as Dogwood, just set the OPENEDX_RELEASE variable before running the scripts. For example: 
- <code> export OPENEDX_RELEASE=the-tag/you-want-to-install</code>
+ : export OPENEDX_RELEASE=the-tag/you-want-to-install
  <pre> wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/ansible-bootstrap.sh -O - | sudo bash</pre>
  <pre> wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash</pre>
 <pre style="color: red">
