@@ -22,4 +22,21 @@ TASK: [rbenv | check ruby {{ forum_ruby_version }} installed] *****************
 failed: [localhost] => {"changed": true, "cmd": "rbenv versions | grep 1.9.3-p551", "delta": "0:00:00.086749", "end": "2016-10-05 14:41:45.447651", "rc": 1, "start": "2016-10-05 14:41:45.360902", "warnings": []}
 stderr: Warning: no Ruby detected on the system
 ...ignoring
+PLAY RECAP ******************************************************************** 
+INFO:ansible.callback_plugins.datadog_tasks_timing:edxapp | gather {{ item }} static assets with paver ---------------------------- 687.54s
+INFO:ansible.callback_plugins.datadog_tasks_timing:rbenv | install ruby {{ forum_ruby_version }} ---------------------------------- 201.00s
+INFO:ansible.callback_plugins.datadog_tasks_timing:insights | run collectstatic --------------------------------------------------- 182.62s
+INFO:ansible.callback_plugins.datadog_tasks_timing:forum | install comments service bundle ---------------------------------------- 177.15s
+INFO:ansible.callback_plugins.datadog_tasks_timing:insights | install application requirements ------------------------------------- 97.88s
+INFO:ansible.callback_plugins.datadog_tasks_timing:mongo | Install mongo server and recommends ------------------------------------- 65.16s
+INFO:ansible.callback_plugins.datadog_tasks_timing:edxapp | install python requirements -------------------------------------------- 56.87s
+INFO:ansible.callback_plugins.datadog_tasks_timing:insights | install bower dependencies ------------------------------------------- 45.36s
+INFO:ansible.callback_plugins.datadog_tasks_timing:edxapp_common | Install system packages ----------------------------------------- 44.80s
+INFO:ansible.callback_plugins.datadog_tasks_timing:certs | Install python requirements --------------------------------------------- 34.54s
+INFO:ansible.callback_plugins.datadog_tasks_timing:
+Playbook edx_sandbox finished: Wed Oct  5 14:51:37 2016, 479 total tasks.  0:39:53 elapsed. 
+
+localhost                  : ok=512  changed=302  unreachable=0    failed=0   
+
+snuon@snux:~$
 </pre>
