@@ -14,3 +14,10 @@ If you want to install an [https://openedx.atlassian.net/wiki/display/DOC/Open+e
  Use dpkg --info (= dpkg-deb --info) to examine archive files,
  and dpkg --contents (= dpkg-deb --contents) to list their contents.
  ...ignoring
+ TASK: [rbenv | check ruby-build installed] ************************************ 
+ failed: [localhost] => {"changed": true, "cmd": ["test", "-x", "/usr/local/bin/ruby-build"], "delta": "0:00:00.004055", "end": "2016-10-05 14:41:38.540405", "rc": 1, "start": "2016-10-05 14:41:38.536350", "warnings": []}
+ ...ignoring
+ TASK: [rbenv | check ruby {{ forum_ruby_version }} installed] ***************** 
+ failed: [localhost] => {"changed": true, "cmd": "rbenv versions | grep 1.9.3-p551", "delta": "0:00:00.086749", "end": "2016-10-05 14:41:45.447651", "rc": 1, "start": "2016-10-05 14:41:45.360902", "warnings": []}
+ stderr: Warning: no Ruby detected on the system
+ ...ignoring
