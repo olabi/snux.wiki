@@ -9,10 +9,10 @@ If you want to install an Open edX release, such as Dogwood, just set the OPENED
 : <code> wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/ansible-bootstrap.sh -O - | sudo bash</code>
 : <code> wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash</code>
 <pre style="color: red">
-: TASK: [mysql | Look for mysql 5.6] ******************************************** 
-: failed: [localhost] => {"changed": false, "cmd": "dpkg -s mysql-server", "delta": "0:00:00.020949", "end": "2016-10-05 13:13:07.972576", "rc": 1, "start": "2016-10-05 13:13:07.951627", "stdout_lines": [], "warnings": []}
-: stderr: Package `mysql-server' is not installed and no info is available.
-: Use dpkg --info (= dpkg-deb --info) to examine archive files,
+ TASK: [mysql | Look for mysql 5.6] ******************************************** 
+ failed: [localhost] => {"changed": false, "cmd": "dpkg -s mysql-server", "delta": "0:00:00.020949", "end": "2016-10-05 13:13:07.972576", "rc": 1, "start": "2016-10-05 13:13:07.951627", "stdout_lines": [], "warnings": []}
+ stderr: Package `mysql-server' is not installed and no info is available.
+ Use dpkg --info (= dpkg-deb --info) to examine archive files,
 and dpkg --contents (= dpkg-deb --contents) to list their contents.
-: ...ignoring
+ ...ignoring
 </pre>
