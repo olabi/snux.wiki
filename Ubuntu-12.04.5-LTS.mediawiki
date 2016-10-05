@@ -385,4 +385,14 @@ $ sudo apt-get upgrade -y
 : Processing triggers for ureadahead ...
 : Processing triggers for man-db ...
 : Setting up tzdata (2016f-0ubuntu0.12.04) ...
+
+$ sudo reboot
+
+$ sudo apt-get upgrade -y
+: Reading package lists... Done
+: Building dependency tree       
+: Reading state information... Done
+: The following packages have been kept back:
+:   landscape-common linux-headers-generic-lts-trusty linux-image-generic-lts-trusty
+: 0 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
 $
