@@ -10,7 +10,93 @@ $ sudo /etc/init.d/networking restart
 
 $ sudo reboot
 
-$ sudo sh -c "echo 'deb http://download.virtualbox.org/virtualbox/debian '$(lsb_release -cs)' contrib non-free' /etc/apt/sources.list.d/virtualbox.list" && wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add - && sudo apt-get update && sudo apt-get install virtualbox-5.0
+$ sudo apt-get update -y
+: 
+: Get:1 http://us.archive.ubuntu.com precise Release.gpg [198 B]
+: Get:2 http://us.archive.ubuntu.com precise-updates Release.gpg [198 B]
+: Get:3 http://us.archive.ubuntu.com precise-backports Release.gpg [198 B]
+: Get:4 http://security.ubuntu.com precise-security Release.gpg [198 B]
+: Hit http://us.archive.ubuntu.com precise Release          
+: Err http://us.archive.ubuntu.com precise Release                       
+:   
+: Get:5 http://security.ubuntu.com precise-security Release [55.5 kB]    
+: Get:6 http://us.archive.ubuntu.com precise-updates Release [55.4 kB]
+: Get:7 http://us.archive.ubuntu.com precise-backports Release [55.5 kB]
+: Get:8 http://us.archive.ubuntu.com precise-updates/main Sources [497 kB]                    
+: Get:9 http://security.ubuntu.com precise-security/main Sources [143 kB]
+: Get:10 http://us.archive.ubuntu.com precise-updates/restricted Sources [8,708 B]
+: Get:11 http://us.archive.ubuntu.com precise-updates/universe Sources [131 kB]     
+: Get:12 http://us.archive.ubuntu.com precise-updates/multiverse Sources [10.5 kB]
+: Get:13 http://us.archive.ubuntu.com precise-updates/main amd64 Packages [1,016 kB]
+: Get:14 http://security.ubuntu.com precise-security/restricted Sources [4,476 B]   
+: Get:15 http://security.ubuntu.com precise-security/universe Sources [52.2 kB]
+: Get:16 http://security.ubuntu.com precise-security/multiverse Sources [3,045 B]              
+: Get:17 http://security.ubuntu.com precise-security/main amd64 Packages [635 kB]               
+: Get:18 http://us.archive.ubuntu.com precise-updates/restricted amd64 Packages [16.2 kB]      
+: Get:19 http://us.archive.ubuntu.com precise-updates/universe amd64 Packages [280 kB]          
+: Get:20 http://us.archive.ubuntu.com precise-updates/multiverse amd64 Packages [17.1 kB]     
+: Get:21 http://us.archive.ubuntu.com precise-updates/main i386 Packages [1,080 kB]             
+: Get:22 http://us.archive.ubuntu.com precise-updates/restricted i386 Packages [16.1 kB]        
+: Get:23 http://us.archive.ubuntu.com precise-updates/universe i386 Packages [290 kB]            
+: Get:24 http://us.archive.ubuntu.com precise-updates/multiverse i386 Packages [17.3 kB]      
+: Get:25 http://security.ubuntu.com precise-security/restricted amd64 Packages [11.6 kB]       
+: Get:26 http://security.ubuntu.com precise-security/universe amd64 Packages [136 kB]              
+: Get:27 http://security.ubuntu.com precise-security/multiverse amd64 Packages [3,365 B]       
+: Get:28 http://security.ubuntu.com precise-security/main i386 Packages [702 kB]                  
+: Get:29 http://us.archive.ubuntu.com precise-updates/main TranslationIndex [208 B]            
+: Get:30 http://us.archive.ubuntu.com precise-updates/multiverse TranslationIndex [202 B]           
+: Get:31 http://us.archive.ubuntu.com precise-updates/restricted TranslationIndex [202 B]           
+: Get:32 http://us.archive.ubuntu.com precise-updates/universe TranslationIndex [205 B]             
+: Get:33 http://us.archive.ubuntu.com precise-backports/main Sources [5,922 B]                      
+: Get:34 http://us.archive.ubuntu.com precise-backports/restricted Sources [28 B]              
+: Get:35 http://us.archive.ubuntu.com precise-backports/universe Sources [44.2 kB]       
+: Get:36 http://us.archive.ubuntu.com precise-backports/multiverse Sources [5,750 B]         
+: Get:37 http://security.ubuntu.com precise-security/restricted i386 Packages [11.6 kB]       
+: Get:38 http://security.ubuntu.com precise-security/universe i386 Packages [144 kB]   
+: Get:39 http://us.archive.ubuntu.com precise-backports/main amd64 Packages [6,477 B]
+: Get:40 http://security.ubuntu.com precise-security/multiverse i386 Packages [3,535 B]           
+: Get:41 http://security.ubuntu.com precise-security/main TranslationIndex [208 B]     
+: Get:42 http://security.ubuntu.com precise-security/multiverse TranslationIndex [199 B]   
+: Get:43 http://security.ubuntu.com precise-security/restricted TranslationIndex [202 B]
+: Get:44 http://us.archive.ubuntu.com precise-backports/restricted amd64 Packages [28 B]
+: Get:45 http://us.archive.ubuntu.com precise-backports/universe amd64 Packages [46.2 kB]
+: Get:46 http://us.archive.ubuntu.com precise-backports/multiverse amd64 Packages [5,419 B]
+: Get:47 http://us.archive.ubuntu.com precise-backports/main i386 Packages [6,478 B]   
+: Get:48 http://us.archive.ubuntu.com precise-backports/restricted i386 Packages [28 B]
+: Get:49 http://us.archive.ubuntu.com precise-backports/universe i386 Packages [46.1 kB]
+: Get:50 http://us.archive.ubuntu.com precise-backports/multiverse i386 Packages [5,413 B]
+: Get:51 http://us.archive.ubuntu.com precise-backports/main TranslationIndex [202 B]  
+: Get:52 http://us.archive.ubuntu.com precise-backports/multiverse TranslationIndex [202 B]
+: Get:53 http://security.ubuntu.com precise-security/universe TranslationIndex [205 B]
+: Get:54 http://us.archive.ubuntu.com precise-backports/restricted TranslationIndex [193 B]
+: Get:55 http://us.archive.ubuntu.com precise-backports/universe TranslationIndex [205 B]  
+: Get:56 http://us.archive.ubuntu.com precise-updates/main Translation-en [423 kB]
+: Get:57 http://security.ubuntu.com precise-security/main Translation-en [262 kB]        
+: Get:58 http://security.ubuntu.com precise-security/multiverse Translation-en [1,993 B]
+: Get:59 http://security.ubuntu.com precise-security/restricted Translation-en [2,976 B]       
+: Get:60 http://security.ubuntu.com precise-security/universe Translation-en [87.3 kB]         
+: Get:61 http://us.archive.ubuntu.com precise-updates/multiverse Translation-en [10.1 kB]
+: Get:62 http://us.archive.ubuntu.com precise-updates/restricted Translation-en [3,869 B]
+: Get:63 http://us.archive.ubuntu.com precise-updates/universe Translation-en [168 kB]
+: Get:64 http://us.archive.ubuntu.com precise-backports/main Translation-en [5,737 B]
+: Get:65 http://us.archive.ubuntu.com precise-backports/multiverse Translation-en [4,852 B]
+: Get:66 http://us.archive.ubuntu.com precise-backports/restricted Translation-en [28 B]
+: Get:67 http://us.archive.ubuntu.com precise-backports/universe Translation-en [35.9 kB]
+: Fetched 6,579 kB in 5s (1,305 kB/s)                                       
+: Reading package lists... Done
+: W: A error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error: http://us.archive.ubuntu.com precise Release: The following signatures were invalid: BADSIG 40976EAF437D05B5 Ubuntu Archive Automatic Signing Key <ftpmaster@ubuntu.com>
+
+W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/precise/Release  
+
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+
+$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 40976EAF437D05B5
+Executing: gpg --ignore-time-conflict --no-options --no-default-keyring --secret-keyring /tmp/tmp.m732mq394H --trustdb-name /etc/apt/trustdb.gpg --keyring /etc/apt/trusted.gpg --primary-keyring /etc/apt/trusted.gpg --keyserver keyserver.ubuntu.com --recv-keys 40976EAF437D05B5
+gpg: requesting key 437D05B5 from hkp server keyserver.ubuntu.com
+gpg: key 437D05B5: "Ubuntu Archive Automatic Signing Key <ftpmaster@ubuntu.com>" 29 new signatures
+gpg: no ultimately trusted keys found
+gpg: Total number processed: 1
+gpg:         new signatures: 29
 
 $ sudo rm -fr /var/lib/apt/lists
 
