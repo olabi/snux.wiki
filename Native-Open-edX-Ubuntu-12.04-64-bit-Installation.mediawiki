@@ -112,6 +112,7 @@ $
 <pre>
 snuon@snux:~$ sudo su -
 root@snux:~# export OPENEDX_RELEASE=open-release/eucalyptus.2
+root@snux:~# wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/ansible-bootstrap.sh -O - | sudo bash
 root@snux:~# wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
 --2016-10-05 15:10:52--  https://raw.githubusercontent.com/edx/configuration/open-release/eucalyptus.2/util/install/sandbox.sh
 
