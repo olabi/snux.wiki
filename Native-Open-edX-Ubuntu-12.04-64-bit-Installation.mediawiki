@@ -132,3 +132,4 @@ Playbook edx_sandbox finished: Wed Oct  5 15:56:34 2016, 477 total tasks.  0:27:
 localhost                  : ok=493  changed=101  unreachable=0    failed=0   
 
 </pre>
+[https://www.dropbox.com/s/udrcndb02cjkozx/log.txt?dl=0]
