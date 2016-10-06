@@ -8,6 +8,7 @@ $ sudo vi /etc/network/interfaces
 
 [https://youtu.be/v5DBM5SiTLE]
 
+
 $ sudo /etc/init.d/networking restart 
 
 $ sudo reboot
