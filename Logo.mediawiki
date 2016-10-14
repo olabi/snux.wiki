@@ -11,3 +11,5 @@
 [https://openedx.slack.com/archives/microsites/p1468552119000044]
 
 [https://www.fun-mooc.fr/]
+
+SSH : [https://openedx.slack.com/archives/ops/p1474031752000424]
