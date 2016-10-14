@@ -13,3 +13,16 @@
 [https://www.fun-mooc.fr/]
 
 SSH : [https://openedx.slack.com/archives/ops/p1474031752000424]
+
+LMS port : 
+<pre>
+$ cd /edx/app/nginx/sites-available
+$ sudo vi lms
+$ sudo service nginx stop
+$ sudo service nginx start
+$ sudo -H -u edxapp bash
+$ vi ~/lms.env.json
+$ vi ~/cms.env.json
+$ sudo /edx/bin/supervisorctl restart edxapp:
+$ sudo /edx/bin/supervisorctl restart edxapp_worker:
+</pre>
