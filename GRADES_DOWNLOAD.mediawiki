@@ -4,7 +4,7 @@ lms.env.json
          "ROOT_PATH": "",
          "STORAGE_CLASS": "django.core.files.storage.FileSystemStorage",
          "STORAGE_KWARGS": {
-             "location": "/edx/var/edxapp/media"
+             "location": "/edx/var/edxapp"
          },
          "STORAGE_TYPE": ""
      }
@@ -15,7 +15,7 @@ cms.env.json
          "ROOT_PATH": "",
          "STORAGE_CLASS": "django.core.files.storage.FileSystemStorage",
          "STORAGE_KWARGS": {
-             "location": "/edx/var/edxapp/media"
+             "location": "/edx/var/edxapp"
          },
          "STORAGE_TYPE": ""
      }
