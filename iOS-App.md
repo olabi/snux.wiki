@@ -21,4 +21,4 @@ vagrant@precise64:~$
 
 3. default_config/local.yaml 에 OAUTH_CLIENT_ID 추가하면 앱에서 로그인 됩니다.
 
-![screenshot](http://cafeptthumb2.phinf.naver.net/20160421_264/olabi_1461222881754zrWUr_PNG/Screen_Shot_2016-04-21_at_4.03.31_PM.png)
+![screenshot](http://cafeptthumb2.phinf.naver.net/20160421_264/olabi_1461222881754zrWUr_PNG/Screen_Shot_2016-04-21_at_4.03.31_PM.png?type=w740)
