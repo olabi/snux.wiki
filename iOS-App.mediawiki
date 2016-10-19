@@ -2,7 +2,6 @@
 
 아이콘 밑에 보이는 어플이름을 좀 바꾸고 싶다면...?? [http://blog.yagom.net/m/38]
 
-앱 로그인 성공했습니다. 
 
 1. Django createsuperuser 
 <pre>
