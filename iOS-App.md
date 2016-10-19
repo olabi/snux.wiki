@@ -2,7 +2,8 @@
 
 아이콘 밑에 보이는 어플이름을 좀 바꾸고 싶다면...?? [http://blog.yagom.net/m/38]
 
-설정
+ 설정
+
  Django createsuperuser 
 
 > vagrant@precise64:~$ sudo -u edxapp /edx/bin/python.edxapp /edx/app/edxapp/edx-platform/manage.py lms --settings=aws createsuperuser --username olabi
