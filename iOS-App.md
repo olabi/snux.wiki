@@ -8,7 +8,7 @@
 > vagrant@precise64:~$ sudo -u edxapp /edx/bin/python.edxapp /edx/app/edxapp/edx-platform/manage.py lms --settings=aws createsuperuser --username olabi
 
 
-2.http://0.0.0.0/admin 로그인 후 Oauth2 Client 추가 
+2. http://0.0.0.0/admin 로그인 후 Oauth2 Client 추가 
 
 3. default_config/local.yaml 에 OAUTH_CLIENT_ID 추가하면 앱에서 로그인 됩니다.
 
