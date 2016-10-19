@@ -4,6 +4,7 @@
 
 
 1. Django createsuperuser 
+
 > vagrant@precise64:~$ sudo -u edxapp /edx/bin/python.edxapp /edx/app/edxapp/edx-platform/manage.py lms --settings=aws createsuperuser --username olabi
 > 2016-04-20 16:34:39,949 INFO 5376 [dd.dogapi] dog_stats_api.py:66 - Initializing dog api to use statsd: localhost, 8125
 > System check identified some issues:
