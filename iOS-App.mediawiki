@@ -12,7 +12,7 @@ System check identified some issues:
 WARNINGS:
 wiki.ArticleRevision.ip_address: (fields.W900) IPAddressField has been deprecated. Support for it (except in historical migrations) will be removed in Django 1.9.
 HINT: Use GenericIPAddressField instead.
-Email address: heosung@gmail.com
+Email address: ******@gmail.com
 Password: 
 Password (again): 
 Superuser created successfully.
