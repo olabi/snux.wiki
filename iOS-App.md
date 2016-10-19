@@ -4,7 +4,6 @@
 
 
 1. Django createsuperuser 
-<pre>
 vagrant@precise64:~$ sudo -u edxapp /edx/bin/python.edxapp /edx/app/edxapp/edx-platform/manage.py lms --settings=aws createsuperuser --username olabi
 2016-04-20 16:34:39,949 INFO 5376 [dd.dogapi] dog_stats_api.py:66 - Initializing dog api to use statsd: localhost, 8125
 System check identified some issues:
@@ -17,7 +16,9 @@ Password:
 Password (again): 
 Superuser created successfully.
 vagrant@precise64:~$ 
-</pre>
+
 2.http://0.0.0.0/admin 로그인 후 Oauth2 Client 추가 
 
 3. default_config/local.yaml 에 OAUTH_CLIENT_ID 추가하면 앱에서 로그인 됩니다.
+
+![screenshot](http://cafeptthumb2.phinf.naver.net/20160421_264/olabi_1461222881754zrWUr_PNG/Screen_Shot_2016-04-21_at_4.03.31_PM.png)
