@@ -93,7 +93,10 @@ W: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/precise/Release
 
 W: Some index files failed to download. They have been ignored, or old ones used instead.
 
-$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 40976EAF437D05B5
+http://rageworx.tistory.com/1586
+ubuntu@ip-172-31-26-103:~$ sudo apt-key add ./7F0CEB10
+
+!$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 40976EAF437D05B5
 Executing: gpg --ignore-time-conflict --no-options --no-default-keyring --secret-keyring /tmp/tmp.m732mq394H --trustdb-name /etc/apt/trustdb.gpg --keyring /etc/apt/trusted.gpg --primary-keyring /etc/apt/trusted.gpg --keyserver keyserver.ubuntu.com --recv-keys 40976EAF437D05B5
 gpg: requesting key 437D05B5 from hkp server keyserver.ubuntu.com
 gpg: key 437D05B5: "Ubuntu Archive Automatic Signing Key <ftpmaster@ubuntu.com>" 29 new signatures
