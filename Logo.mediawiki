@@ -12,6 +12,8 @@
 
 [https://www.fun-mooc.fr/]
 
+Vagrant is stuck: "Authentication failure. Retrying..." : [https://openedx.atlassian.net/wiki/pages/viewpage.action?pageId=157802739]
+
 SSH : [https://openedx.slack.com/archives/ops/p1474031752000424]
 
 LMS port : 
